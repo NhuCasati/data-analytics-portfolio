@@ -2,15 +2,24 @@
 
 Welcome to my data analytics portfolio.
 
-Here, I share projects that reflect how I approach data—from understanding the business problem and preparing the data to building dashboards and communicating practical insights.
+Here, I share projects that reflect how I approach data—from understanding the business problem and preparing the data to analysing patterns, building dashboards, developing models and communicating practical insights.
 
-My current work includes SQL analysis, Power BI reporting and Tableau visualisation.
+My current work includes **Python, SQL, Power BI and Tableau**, with projects focused on business analysis, supply chain, sales, CRM and marketing performance.
 
 ## 📚 Table of Contents
 
+- [Python](#python)
 - [SQL](#sql)
 - [Power BI](#power-bi)
 - [Tableau](#tableau)
+
+---
+
+# Python
+
+| Project | Area of Analysis | Description |
+|---|---|---|
+| 🚚 [Supply Chain Logistics Performance Analysis](https://github.com/NhuCasati/Supply-Chain-Logistics-Analysis) | Supply chain analytics, delivery performance, operational risk and predictive modelling | Analysed 32,065 logistics observations using Python, pandas, NumPy, Matplotlib and scikit-learn. The project covers data validation, cleaning, feature engineering, exploratory analysis, delivery-risk analysis and a leakage-aware Random Forest baseline model, with a focus on translating analytical findings into practical business recommendations. |
 
 ---
 
@@ -42,4 +51,4 @@ My current work includes SQL analysis, Power BI reporting and Tableau visualisat
 
 ## 🌱 Portfolio in Progress
 
-I am continuing to expand this portfolio with projects that demonstrate practical problem-solving, clear data storytelling and thoughtful dashboard design.
+I am continuing to expand this portfolio with projects that demonstrate practical problem-solving, reproducible analysis, clear data storytelling and thoughtful dashboard design.
